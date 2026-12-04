@@ -1,0 +1,43 @@
+# axsysDev Labs .gitignore — Docs Repository
+# Applies to: axsysdev-docs
+# Purpose: Excludes environment secrets, dependencies, docs-site build
+# output, and OS/IDE files from public documentation and guides.
+# Template type: Generic/Web
+# Owner: axsysDev Labs (axsysTek, Inc.) | github.com/axsysdev-labs
+# Last reviewed: 2026-12
+
+# Environment and secrets (public repo: never commit these)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+
+# Docs site build output
+dist/
+build/
+site/
+_site/
+.docusaurus/
+.cache/
+
+# Drafts and scratch notes
+drafts/
+*.draft.md
+
+# IDE / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
